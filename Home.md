@@ -15,8 +15,8 @@ In-process ONNX Runtime inference engine for YOLO object detection in architectu
 * **Pure .NET Deployment:** Zero Python runtime, PyTorch, or pip package prerequisites on target client or server environments.
 
 ### 🔗 Dependencies
-* [[DiGi.Core]|https://github.com/ZiolkowskiJakub/DiGi.Core/wiki]
-* [[DiGi.YOLO]|https://github.com/ZiolkowskiJakub/DiGi.YOLO/wiki]
+* [[DiGi.Core|https://github.com/ZiolkowskiJakub/DiGi.Core/wiki]]
+* [[DiGi.YOLO|https://github.com/ZiolkowskiJakub/DiGi.YOLO/wiki]]
 
 ---
 
